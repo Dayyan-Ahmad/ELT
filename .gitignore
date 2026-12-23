@@ -1,0 +1,31 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.egg-info/
+.pytest_cache/
+.idea/
+.vscode/
+
+# dbt
+elt/target/
+elt/dbt_packages/
+elt/logs/
+logs/
+
+# local extracts
+data/
+
+# Airflow local runtime
+airflow/
+airflow.db
+airflow.db-wal
+airflow.db-shm
+airflow.db-journal
+airflow.cfg
+standalone_admin_password.txt
+simple_auth_manager_passwords.json.generated
+*.pid
+*.log

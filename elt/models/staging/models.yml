@@ -1,0 +1,51 @@
+models: 
+  - name: stg_customers
+    description: "Staging customers table"
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_products
+    description: "Staging products table"
+    columns:
+      - name: product_id
+        tests:
+          - unique
+          - not_null
+      - name: name
+        tests:
+          - not_null
+      - name: product_number
+        tests:
+          - not_null
+      - name: color
+        tests:
+          - not_null
+  
+  - name: stg_orders
+    description: "Staging orders table"
+    columns: 
+      - name: sales_order_id
+        tests: 
+          - not_null
+      - name: sales_order_detail_id
+        tests:
+          - unique
+          - not_null
+      - name: order_qty
+        tests:
+          - not_null
+      - name: unit_price
+        tests:
+          - not_null
+      - name: customer_id
+        tests:
+          - not_null
+      - name: product_id
+        tests:
+          - not_null
+      - name: order_date
+        tests:
+          - not_null
